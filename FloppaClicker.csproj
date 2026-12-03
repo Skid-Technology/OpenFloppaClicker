@@ -1,0 +1,33 @@
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" />
+
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <Platform Condition="'$(Platform)' == ''">AnyCPU</Platform>
+    <ProjectGuid>{191EC69A-5F65-43E9-BC2F-ED656EE5FA60}</ProjectGuid>
+    <RootNamespace>FloppaClicker</RootNamespace>
+    <AssemblyName>FloppaClicker</AssemblyName>
+    <OutputType>WinExe</OutputType>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\net481\</OutputPath>
+    <LangVersion>8.0</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <DebugType>portable</DebugType>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Ctl.cs;G.cs;Graph.cs;MainForm.cs;PasswordGate.cs;PBtn.cs;PField.cs;Seg.cs;Slider.cs;Splash.cs;Toggle.cs;Properties\AssemblyInfo.cs" />
+    <None Include="app.manifest" />
+    <EmbeddedResource Include="assets\Logo.png" LogicalName="FloppaClicker.Assets.Logo.png" />
+  </ItemGroup>
+
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
