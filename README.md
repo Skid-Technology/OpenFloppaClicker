@@ -1,3 +1,11 @@
+<h1 align="center">NEW LINKS - SKID SOLUTIONS GIT</h1>
+<h2 align="center">
+  All repositories: <a href="https://git.skidsolutions.xyz/Skid-Technology">https://git.skidsolutions.xyz/Skid-Technology</a><br>
+  This repository: <a href="https://git.skidsolutions.xyz/Skid-Technology/OpenFloppaClicker">https://git.skidsolutions.xyz/Skid-Technology/OpenFloppaClicker</a>
+</h2>
+
+<hr>
+
 https://github.com/Floppaware/floppaac
 
 <p align="center">
