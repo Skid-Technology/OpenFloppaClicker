@@ -1,4 +1,4 @@
-https://skid.solutions/
+<p align="center">https://skid.solutions/</p>
 
 https://github.com/Floppaware/floppaac
 
