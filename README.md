@@ -5,14 +5,14 @@ https://github.com/Floppaware/floppaac
 <p align="center">
   <img src="assets/ss.png" alt="Skid Solutions Banner" width="350" />
   <br><br>
-  <a href="https://discord.gg/skidsolutions">
+  <a href="https://discord.gg/skid-solutions/">
     <img src="https://img.shields.io/badge/Discord-Skid%20Solutions-18181b?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=09090b" alt="Discord" />
   </a>
   <img src="https://img.shields.io/badge/.NET%20Framework-4.8.1-27272a?style=for-the-badge&labelColor=09090b" alt=".NET Framework 4.8.1" />
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/skidsolutions">https://discord.gg/skidsolutions</a>
+  <a href="https://discord.gg/skid-solutions/">https://discord.gg/skid-solutions/</a>
 </p>
 
 <p align="center">
