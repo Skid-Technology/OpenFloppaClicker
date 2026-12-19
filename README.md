@@ -1,4 +1,4 @@
-<p align="center">[https://skid.solutions](https://discord.gg/skid-solutions)/</p>
+<p align="center">https://discord.gg/skid-solutions</p>
 
 https://github.com/Floppaware/floppaac
 
